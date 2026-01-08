@@ -156,3 +156,8 @@ binance_trades.csv
 
 # Ignore large video files (assistant)
 src/data/chat_agent/*.mov
+
+
+# backtest run artifacts
+src/userland/runs/
+!src/userland/runs/.gitkeep
