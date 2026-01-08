@@ -1,0 +1,49 @@
+{
+  "token": "SOL",
+  "timeframe": "2H",
+  "exchange": "HYPERLIQUID",
+  "days_back": 500.0,
+  "run_timestamp": "20260105_171241",
+  "outdir": "src/userland/runs",
+  "run_dir": "src/userland/runs/20260105_171241",
+  "tag": "oos_180d_2h_ch90_ft-5e-5_om48_prev",
+  "params": {
+    "channel_len": 90,
+    "exit_len": 20,
+    "atr_period": 14,
+    "stop_n": 2.0,
+    "fee": 0.0005,
+    "slippage": 0.0,
+    "long_only": true
+  },
+  "overlays": {
+    "zones_filter": {
+      "enabled": true,
+      "pivot_k": 3,
+      "zone_width_atr": 0.5,
+      "touch_thr_atr": 1.0
+    },
+    "funding_oi": {
+      "enabled": true,
+      "symbol": "SOL",
+      "fund_ema": 24,
+      "fund_thr": -5e-05,
+      "oi_ma": 48,
+      "oi_slope_thr": 0.0,
+      "funding_csv": null,
+      "oi_csv": null,
+      "binance_proxy": true,
+      "binance_symbol": "SOLUSDT",
+      "binance_oi_period": "2h",
+      "no_api_fallback": true
+    }
+  },
+  "stats": {
+    "final_equity": 0.8682921354269292,
+    "cagr": -0.24902062626396892,
+    "max_drawdown": -0.2204431781204469,
+    "sharpe": -0.7281738266514285,
+    "trades": 21,
+    "bars": 2160
+  }
+}

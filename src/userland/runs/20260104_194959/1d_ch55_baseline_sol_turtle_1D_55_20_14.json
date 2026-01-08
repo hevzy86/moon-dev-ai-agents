@@ -1,0 +1,28 @@
+{
+  "token": "SOL",
+  "timeframe": "1D",
+  "exchange": "HYPERLIQUID",
+  "days_back": 900.0,
+  "run_timestamp": "20260104_194959",
+  "outdir": "src/userland/runs",
+  "run_dir": "src/userland/runs/20260104_194959",
+  "tag": "1d_ch55_baseline",
+  "params": {
+    "channel_len": 55,
+    "exit_len": 20,
+    "atr_period": 14,
+    "stop_n": 1.5,
+    "fee": 0.0005,
+    "slippage": 0.0,
+    "long_only": true
+  },
+  "overlays": {},
+  "stats": {
+    "final_equity": 4.513506068550417,
+    "cagr": 0.8426455443769301,
+    "max_drawdown": -0.4697572471513892,
+    "sharpe": 1.3780236091376266,
+    "trades": 14,
+    "bars": 900
+  }
+}

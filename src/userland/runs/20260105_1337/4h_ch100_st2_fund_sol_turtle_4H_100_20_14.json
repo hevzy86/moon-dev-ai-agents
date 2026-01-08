@@ -1,0 +1,37 @@
+{
+  "token": "SOL",
+  "timeframe": "4H",
+  "exchange": "HYPERLIQUID",
+  "days_back": 700.0,
+  "run_timestamp": "20260105_1337",
+  "outdir": "src/userland/runs",
+  "run_dir": "src/userland/runs/20260105_1337",
+  "tag": "4h_ch100_st2_fund",
+  "params": {
+    "channel_len": 100,
+    "exit_len": 20,
+    "atr_period": 14,
+    "stop_n": 2.0,
+    "fee": 0.0005,
+    "slippage": 0.0,
+    "long_only": true
+  },
+  "overlays": {
+    "funding_oi": {
+      "enabled": true,
+      "symbol": "SOL",
+      "fund_ema": 24,
+      "fund_thr": 0.0,
+      "oi_ma": 24,
+      "oi_slope_thr": 0.0
+    }
+  },
+  "stats": {
+    "final_equity": 1.7452759252420742,
+    "cagr": 0.337041494397347,
+    "max_drawdown": -0.28589209311778496,
+    "sharpe": 0.9279068947086114,
+    "trades": 37,
+    "bars": 4199
+  }
+}

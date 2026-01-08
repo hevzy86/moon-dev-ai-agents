@@ -1,0 +1,27 @@
+{
+  "token": "SOL",
+  "timeframe": "4H",
+  "exchange": "HYPERLIQUID",
+  "days_back": 700.0,
+  "run_timestamp": "20260102_172131",
+  "outdir": "src/userland/runs",
+  "run_dir": "src/userland/runs/20260102_172131",
+  "tag": "sol_turtle_4h_ch100",
+  "params": {
+    "channel_len": 100,
+    "exit_len": 20,
+    "atr_period": 14,
+    "stop_n": 1.5,
+    "fee": 0.0005,
+    "slippage": 0.0,
+    "long_only": true
+  },
+  "stats": {
+    "final_equity": 1.5567813845769818,
+    "cagr": 0.259670181738618,
+    "max_drawdown": -0.32179377259572317,
+    "sharpe": 0.7836968235224937,
+    "trades": 40,
+    "bars": 4199
+  }
+}
